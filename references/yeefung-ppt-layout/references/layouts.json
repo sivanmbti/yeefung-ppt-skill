@@ -1,0 +1,200 @@
+{
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "margin": 72,
+    "columns": 12,
+    "column": 80,
+    "gutter": 16,
+    "baseline": 8
+  },
+  "colors": {
+    "paper": "#FFFFFF",
+    "ink": "#1A1A1A",
+    "muted": "#666666",
+    "subtle": "#989898",
+    "rule": "#E6E6E6",
+    "surface": "#F2F2F2",
+    "accent": "#002FA7",
+    "barMuted": "#666666"
+  },
+  "font": "Microsoft YaHei",
+  "layouts": {
+    "YF-DATA-01": {
+      "titleMax": 24,
+      "subtitleMax": 42,
+      "chartTitleMax": 22,
+      "noteMax": 52,
+      "sourceMax": 56,
+      "maxPeriods": 6,
+      "boxes": {
+        "title": {
+          "x": 72,
+          "y": 48,
+          "w": 848,
+          "h": 32,
+          "pt": 12,
+          "min": 12,
+          "role": "ink",
+          "linePx": 32
+        },
+        "subtitle": {
+          "x": 72,
+          "y": 96,
+          "w": 848,
+          "h": 32,
+          "pt": 12,
+          "min": 12,
+          "role": "muted",
+          "linePx": 32
+        },
+        "metric": {
+          "x": 72,
+          "y": 224,
+          "w": 272,
+          "h": 144,
+          "pt": 72,
+          "min": 48,
+          "role": "accent",
+          "linePx": 112
+        },
+        "denominator": {
+          "x": 72,
+          "y": 368,
+          "w": 464,
+          "h": 40,
+          "pt": 18,
+          "min": 18,
+          "role": "ink",
+          "linePx": 32
+        },
+        "note": {
+          "x": 72,
+          "y": 456,
+          "w": 464,
+          "h": 96,
+          "pt": 18,
+          "min": 18,
+          "role": "ink",
+          "linePx": 32
+        },
+        "chartTitle": {
+          "x": 552,
+          "y": 224,
+          "w": 656,
+          "h": 40,
+          "pt": 18,
+          "min": 18,
+          "role": "ink",
+          "linePx": 32
+        },
+        "chart": {
+          "x": 552,
+          "y": 280,
+          "w": 656,
+          "h": 320
+        },
+        "source": {
+          "x": 72,
+          "y": 648,
+          "w": 1136,
+          "h": 24,
+          "pt": 12,
+          "min": 12,
+          "role": "muted",
+          "linePx": 24
+        }
+      },
+      "logo": {
+        "x": 1094,
+        "y": 46,
+        "w": 136,
+        "h": 32
+      },
+      "spacingChecks": [
+        {
+          "upper": "title",
+          "lower": "subtitle",
+          "role": "withinGroup"
+        },
+        {
+          "upper": "subtitle",
+          "lower": "metric",
+          "role": "betweenSections"
+        },
+        {
+          "upper": "chartTitle",
+          "lower": "chart",
+          "role": "withinGroup"
+        },
+        {
+          "upper": "denominator",
+          "lower": "note",
+          "role": "betweenSections"
+        },
+        {
+          "upper": "chart",
+          "lower": "source",
+          "role": "betweenSections"
+        }
+      ]
+    }
+  },
+  "spacing": {
+    "steps": [
+      2,
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      56,
+      64,
+      72,
+      88,
+      96
+    ],
+    "fine": [
+      2,
+      4
+    ],
+    "withinGroup": [
+      8,
+      16
+    ],
+    "betweenGroups": [
+      24,
+      32
+    ],
+    "betweenSections": [
+      48,
+      56,
+      64,
+      72,
+      88,
+      96
+    ]
+  },
+  "logoSizing": {
+    "divisor": 62.5,
+    "visibleWidth": 120.02441,
+    "visibleHeight": 28.25049,
+    "clearSpaceFactor": 0.625
+  },
+  "typography": {
+    "fontPxSteps": [
+      16,
+      24,
+      32,
+      48,
+      56,
+      64,
+      72,
+      88,
+      96
+    ],
+    "chartLabelPx": 16,
+    "chartLinePx": 24
+  }
+}

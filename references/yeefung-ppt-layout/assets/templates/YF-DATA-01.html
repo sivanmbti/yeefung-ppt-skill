@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root{color-scheme:light;background:{{SURFACE}};font-family:{{FONT}},"PingFang SC","Noto Sans CJK SC",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;display:grid;place-items:center;min-height:100vh;min-height:100dvh}
+.frame{width:min(100vw,calc(100dvh * 16 / 9));aspect-ratio:16/9;overflow:hidden;position:relative}
+.slide{width:{{WIDTH}}px;height:{{HEIGHT}}px;background:{{PAPER}};position:absolute;transform:scale(var(--scale,1));transform-origin:top left}
+.part{position:absolute;margin:0;font-weight:400}
+.strong{font-weight:700}
+figure{position:absolute;margin:0}
+figure svg{display:block}
+.tick{position:absolute;color:{{MUTED}};font-size:{{CHART_FONT}}px;line-height:{{CHART_LINE}}px;text-align:center;white-space:nowrap}
+.tick.x,.tick.datum{transform:translateX(-50%)}
+.tick.datum{font-weight:700;color:{{INK}}}
+.tick.y{left:0;width:35px;text-align:right}
+@page{size:13.333333in 7.5in;margin:0}
+@media print{body{display:block}.frame,.slide{width:{{WIDTH}}px;height:{{HEIGHT}}px;transform:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main class="frame"><article class="slide" data-layout="{{LAYOUT}}" aria-label="{{TITLE}}" style="--logo-color:{{ACCENT}}">
+{{LOGO}}
+{{CONTENT}}
+{{CHART}}
+</article></main>
+<script>
+const frame=document.querySelector(".frame");
+new ResizeObserver(()=>frame.style.setProperty("--scale",frame.clientWidth/{{WIDTH}})).observe(frame);
+</script>
+</body>
+</html>
+
