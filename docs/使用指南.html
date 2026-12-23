@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YeeFung PPT Skill · 使用指南</title>
+<style>
+:root{--blue:#002fa7;--ink:#1a1a1a;--body:#666;--line:#e6e6e6;--soft:#f2f2f2}
+*{box-sizing:border-box}body{margin:auto;padding:36px 6vw;max-width:1120px;color:var(--ink);font:16px/1.8 "Microsoft YaHei",sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--body);gap:24px}
+header img{width:144px;height:auto}main{margin:60px 0 44px}h1{color:var(--blue);font-size:clamp(32px,5vw,52px);line-height:1.2;letter-spacing:-.025em;margin:0}
+h2{margin:44px 0 16px;font-size:23px}p{margin:10px 0;color:var(--body)}strong{color:var(--ink)}
+ol,ul{padding-left:1.6em}li{padding:3px 0 3px 6px}li::marker{color:var(--blue);font-weight:bold}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+article{border-top:2px solid var(--blue);padding-top:14px;min-width:0}
+h3{margin:0;font-size:19px}code{display:block;font-size:13px;color:var(--body);overflow-wrap:anywhere}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--blue);font-weight:bold}
+summary:hover{background:var(--soft)}summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+blockquote{margin:12px 0;padding:14px 20px;background:var(--soft);border-radius:6px}
+footer{border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:720px){section{grid-template-columns:1fr;gap:16px}header img{width:112px}main{margin-top:42px}}
+@media print{details>*{display:block}article,details{break-inside:avoid}}
+.samples{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.samples a{padding:8px 14px;border-radius:6px;background:var(--soft);color:var(--blue);font-weight:bold;font-size:14px;text-decoration:none}
+.samples a:hover,.samples a:active{background:var(--blue);color:white}
+.samples a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.limits{margin-top:22px;padding:18px 22px;background:var(--soft);border-radius:8px;break-inside:avoid}
+.limits h3{font-size:17px;margin-bottom:10px}
+.limits p{display:grid;grid-template-columns:5em 1fr;gap:12px;font-size:14px;line-height:1.7;margin:7px 0 0}
+@media(max-width:540px){.limits{padding:16px}.limits p{grid-template-columns:1fr;gap:2px;margin-top:12px}}
+.copyAsk{font:inherit;font-size:14px;font-weight:bold;padding:8px 16px;background:var(--blue);color:white;border:0;border-radius:6px;cursor:pointer}.copyAsk:hover{background:var(--ink)}.copyAsk:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+</style>
+<header><img data-asset="logo" src="data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJZRkxPR08iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4Ig0KCSB2aWV3Qm94PSI5Ljk4NTM1IDEwLjg2MDg0IDEyMC4wMjQ0MSAyOC4yNTA0OSIgd2lkdGg9IjEyMC4wMjQ0MSIgaGVpZ2h0PSIyOC4yNTA0OSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+DQoNCjxnIGlkPSJBTExfMV8iIHRyYW5zZm9ybT0idHJhbnNsYXRlKC02ODY5Ljc5IC03MDk4LjU4OSkiPg0KCTxnIGlkPSJBTEwiPg0KCQk8cGF0aCBpZD0iX3gzM18iIGZpbGw9IiMwMDJGQTciIGQ9Ik02ODkyLjEsNzExMS40bC0yLjgsNC44aDEyLjRsLTIuOC00LjhDNjg5Ny40LDcxMDguOCw2ODkzLjYsNzEwOC44LDY4OTIuMSw3MTExLjR6Ii8+DQoJCTxwYXRoIGlkPSJFXzFfIiBmaWxsPSIjMDAyRkE3IiBkPSJNNjkzNy4yLDcxMTguM2MtMy4xLDAtNS41LDIuNi01LjUsNS42djEuMnYwYzAsMy4xLDIuNSw1LjYsNS42LDUuNmgwYzEuNywwLDMuMy0wLjgsNC4yLTINCgkJCWMwLDAsMCwwLDAtMC4xYzAuMi0wLjMsMC4xLTAuNy0wLjItMC45bC0xLjEtMC42Yy0wLjMtMC4xLTAuNi0wLjEtMC44LDAuMWMtMC40LDAuNS0xLDAuOC0xLjYsMC45Yy0xLjcsMC4zLTMuMy0wLjgtMy42LTIuNGw4LDANCgkJCWMwLjMsMCwwLjYtMC4zLDAuNi0wLjZ2LTEuM2MwLDAsMCwwLDAsMEM2OTQyLjcsNzEyMC44LDY5NDAuMiw3MTE4LjMsNjkzNy4yLDcxMTguM3ogTTY5MzQuMiw3MTIzLjNjMC4yLTEuMiwxLjItMi4yLDIuNC0yLjQNCgkJCWMxLjctMC4zLDMuMywwLjgsMy42LDIuNEw2OTM0LjIsNzEyMy4zeiIvPg0KCQk8cGF0aCBpZD0iWSIgZmlsbD0iIzAwMkZBNyIgZD0iTTY5MzEuOCw3MTE5LjNjMC0wLjMtMC4zLTAuNi0wLjYtMC42aC0xLjRjLTAuMiwwLTAuNSwwLjEtMC42LDAuNGwtMy4zLDcuM2wtMy4zLTcuMw0KCQkJYy0wLjEtMC4yLTAuMy0wLjQtMC42LTAuNGgtMS40Yy0wLjEsMC0wLjIsMC0wLjMsMC4xYy0wLjMsMC4xLTAuNSwwLjUtMC4zLDAuOGw0LjQsOS45bC0yLjIsNWMwLDAuMS0wLjEsMC4yLTAuMSwwLjMNCgkJCWMwLDAuMywwLjMsMC42LDAuNiwwLjZoMS40YzAuMiwwLDAuNS0wLjEsMC42LTAuNGw2LjktMTUuNEM2OTMxLjcsNzExOS40LDY5MzEuOCw3MTE5LjQsNjkzMS44LDcxMTkuM3oiLz4NCgkJPHBhdGggaWQ9Il94MzJfIiBmaWxsPSIjMDAyRkE3IiBkPSJNNjkwNy45LDcxMjdsLTYuMiwxMC43aDUuNmMzLDAsNC45LTMuMywzLjQtNS45TDY5MDcuOSw3MTI3eiIvPg0KCQk8cGF0aCBpZD0iX3gzMV8iIGZpbGw9IiMwMDJGQTciIGQ9Ik02ODgwLjMsNzEzMS44Yy0xLjUsMi42LDAuNCw1LjksMy40LDUuOWg1LjZsLTYuMi0xMC43TDY4ODAuMyw3MTMxLjh6Ii8+DQoJCTxwYXRoIGlkPSJOIiBmaWxsPSIjMDAyRkE3IiBkPSJNNjk4MS45LDcxMTguM2MtMS4xLDAtMi4xLDAuMy0zLjEsMC45YzAtMC4zLTAuMi0wLjUtMC41LTAuNWgtMS40Yy0wLjMsMC0wLjUsMC4yLTAuNSwwLjV2MTAuNw0KCQkJYzAsMC4zLDAuMiwwLjUsMC41LDAuNWgxLjRjMC4zLDAsMC41LTAuMiwwLjUtMC41di02LjVjMC0xLjUsMS40LTIuNiwzLjEtMi42YzEuNywwLDMuMSwxLjIsMy4xLDIuNnY2LjVjMCwwLjMsMC4yLDAuNSwwLjUsMC41DQoJCQlsMS40LDBsMCwwYzAuMywwLDAuNS0wLjIsMC41LTAuNXYtNi41QzY5ODcuNCw3MTIwLjYsNjk4NC45LDcxMTguMyw2OTgxLjksNzExOC4zeiIvPg0KCQk8cGF0aCBpZD0iRyIgZmlsbD0iIzAwMkZBNyIgZD0iTTY5OTkuMiw3MTE4LjZoLTEuNGMtMC4zLDAtMC42LDAuMi0wLjYsMC41Yy0wLjktMC42LTEuOS0wLjktMi45LTAuOWgtMC4zYy0zLDAtNS40LDIuNC01LjQsNS40djEuNg0KCQkJdjBjMCwzLDIuNCw1LjQsNS40LDUuNGgwLjNjMSwwLDIuMS0wLjMsMi45LTAuOXYwLjJjMCwwLjktMC40LDEuNy0xLDIuM2MtMS4zLDEuMS0zLjIsMS00LjMtMC4zYy0wLjItMC4yLTAuNS0wLjItMC43LTAuMQ0KCQkJbC0xLjIsMC44YzAsMCwwLDAsMCwwYy0wLjIsMC4yLTAuMywwLjUtMC4xLDAuOGwwLDBjMS4xLDEuMywyLjcsMi4xLDQuMywyLjFjMy4xLDAsNS42LTIuNSw1LjYtNS41di0xMC45DQoJCQlDNjk5OS44LDcxMTguOSw2OTk5LjUsNzExOC42LDY5OTkuMiw3MTE4LjZ6IE02OTk3LjMsNzEyNS40YzAsMS42LTEuMywyLjktMi45LDIuOWgtMC4zbDAsMGMtMS42LDAtMi45LTEuMy0yLjktMi45di0xLjZsMCwwDQoJCQljMC0xLjYsMS4zLTIuOSwyLjktMi45aDAuM2MxLjYsMCwyLjksMS4zLDIuOSwyLjlWNzEyNS40eiIvPg0KCQk8cGF0aCBpZD0iRSIgZmlsbD0iIzAwMkZBNyIgZD0iTTY5NDkuNiw3MTE4LjNjLTMuMSwwLTUuNSwyLjYtNS41LDUuNnYxLjJsMCwwYzAsMy4xLDIuNSw1LjYsNS42LDUuNmgwYzEuNywwLDMuMy0wLjgsNC4yLTINCgkJCWMwLDAsMCwwLDAtMC4xYzAuMi0wLjMsMC4xLTAuNy0wLjItMC45bC0xLjEtMC42Yy0wLjMtMC4xLTAuNi0wLjEtMC44LDAuMWMtMC40LDAuNS0xLDAuOC0xLjYsMC45Yy0xLjcsMC4zLTMuMy0wLjgtMy42LTIuNGw4LDANCgkJCWMwLjMsMCwwLjYtMC4zLDAuNi0wLjZ2LTEuM2MwLDAsMCwwLDAsMEM2OTU1LjIsNzEyMC44LDY5NTIuNyw3MTE4LjMsNjk0OS42LDcxMTguM3ogTTY5NDYuNiw3MTIzLjNjMC4yLTEuMiwxLjItMi4yLDIuNC0yLjQNCgkJCWMxLjctMC4zLDMuMywwLjgsMy42LDIuNEw2OTQ2LjYsNzEyMy4zeiIvPg0KCQk8cGF0aCBpZD0iVSIgZmlsbD0iIzAwMkZBNyIgZD0iTTY5NzMuOSw3MTE4LjZoLTEuNGwwLDBjLTAuMywwLTAuNSwwLjItMC41LDAuNXY2LjVjMCwxLjUtMS40LDIuNi0zLjEsMi42Yy0xLjcsMC0zLjEtMS4yLTMuMS0yLjYNCgkJCXYtNi41YzAtMC4zLTAuMi0wLjUtMC41LTAuNWgtMS40Yy0wLjMsMC0wLjUsMC4yLTAuNSwwLjV2Ni41djBjMCwyLjgsMi41LDUuMSw1LjYsNS4xYzEuMSwwLDIuMS0wLjMsMy4xLTAuOWMwLDAsMCwwLDAsMA0KCQkJYzAsMC4zLDAuMiwwLjUsMC41LDAuNWgxLjRjMC4zLDAsMC41LTAuMiwwLjUtMC41di0xMC43QzY5NzQuNCw3MTE4LjksNjk3NC4yLDcxMTguNiw2OTczLjksNzExOC42eiIvPg0KCQk8cGF0aCBpZD0iRiIgZmlsbD0iIzAwMkZBNyIgZD0iTTY5NjMuMyw3MTE0LjRjMC0wLjMtMC4zLTAuNi0wLjYtMC42aC0wLjZjMCwwLDAsMCwwLDBjLTIuNCwwLTQuNCwxLjktNC40LDQuNHYwLjVoLTEuMg0KCQkJYy0wLjMsMC0wLjYsMC4zLTAuNiwwLjZ2MS4yYzAsMC4zLDAuMywwLjYsMC42LDAuNmgxLjJ2OC43YzAsMC4zLDAuMywwLjYsMC42LDAuNmwxLjIsMGMwLDAsMCwwLDAsMGMwLjMsMCwwLjYtMC4zLDAuNi0wLjZ2LTguNw0KCQkJaDEuMmMwLjMsMCwwLjYtMC4zLDAuNi0wLjZ2LTEuMmMwLTAuMy0wLjMtMC42LTAuNi0wLjZoLTEuMnYtMC41bDAsMGMwLTEsMC44LTEuOSwxLjktMS45aDAuNmMwLDAsMCwwLDAsMGMwLjMsMCwwLjYtMC4zLDAuNi0wLjYNCgkJCVY3MTE0LjR6Ii8+DQoJPC9nPg0KPC9nPg0KPC9zdmc+DQo=" alt="yeefung"><span>内部使用指南 · v0.29</span></header>
+<main>
+<h1>怡丰演示 Skill</h1>
+<p lang="en">YeeFung PPT Skill</p>
+<p>用怡丰演示 Skill 梳理内容、选择版式，按怡丰品牌规范检查字体、色彩与布局</p>
+<nav class="samples" aria-label="完整演示模板">
+<a href="../templates/怡丰品牌演示-通用版-PPT静态编辑版-v1.0.pptx" download="怡丰品牌演示-通用版-PPT静态编辑版-v1.0.pptx">下载 PPT 静态编辑版 · 19 页</a>
+<a href="../templates/怡丰品牌演示-通用版-HTML动画交互版-v1.0.html" target="_blank" rel="noopener" data-template="怡丰品牌演示-通用版-HTML动画交互版-v1.0.html">打开 HTML 动画交互版 · 20 页</a>
+</nav>
+<p>PPT 适合编辑与协作，HTML 适合离线放映，另含一页内部指引</p>
+<details><summary>工具包目录</summary><ul>
+<li>docs/使用指南.html　解压后从这里开始</li>
+<li>templates　两份完整演示稿均可单独复制使用</li>
+<li>SKILL.md 与 references、assets　怡丰演示 Skill，含品牌检查、版式匹配、制作与审稿</li>
+</ul><p>如需保留下载链接，请整体移动工具包文件夹</p></details>
+<h2>你想拿到什么？</h2>
+<p>选一个目标，复制示例发给 AI，附上项目资料和对应模板，把听众和时长换成自己的需求</p>
+<details open><summary>团队协作 · PowerPoint 静态编辑版</summary><p>用 PowerPoint 或 WPS 继续改稿，交付可编辑的 .pptx 文件</p><blockquote>请用怡丰演示 Skill 和我附上的 PPT 模板、项目资料，为客户制作一份 10 分钟的方案演示。保留模板版式和可编辑文字，另存为「项目方案-静态编辑版.pptx」，请提供文件并列出待核实的数据。</blockquote><button type="button" class="copyAsk">复制请求</button></details>
+<details><summary>现场演示 · HTML 动画交互版</summary><p>用浏览器离线演示，保留 .html 可编辑版，分享时另存放映版</p><blockquote>请用怡丰演示 Skill 和我附上的 HTML 动画交互版模板、项目资料，制作一份 10 分钟的客户演示。保留原有编辑、翻页和动效，交付「项目方案-可编辑版.html」。如能实际导出，请另附「项目方案-放映版.html」，默认去掉内部指引，并说明哪些功能已试播。</blockquote><button type="button" class="copyAsk">复制请求</button></details>
+<details><summary>两种都要 · PPT 与 HTML</summary><p>同时附上两份模板，分别制作，两版修改不会自动同步</p><blockquote>请用怡丰演示 Skill，按同一份项目资料和两份模板制作可编辑的 .pptx 与离线 .html。分别提供文件，核对两版的结论、数字和单位，说明页序差异及未实测项。</blockquote><button type="button" class="copyAsk">复制请求</button></details>
+<details><summary>只想审稿 · 逐页修改建议</summary><p>附上已有演示稿，保留原文件，直接在对话中查看建议</p><blockquote>请用怡丰演示 Skill 审查附件，按页码列出问题、影响和修改建议，注明尚未验证的内容，保留原稿。</blockquote><button type="button" class="copyAsk">复制请求</button></details>
+<p>内置脚本可制作产品页样稿，完整演示需要 AI 工具支持文件编辑与下载</p>
+<p>如需自行导出 HTML，在「编辑 → 保存导出」中先保存可编辑版，再导出放映版</p>
+<script>
+for(const btn of document.querySelectorAll('.copyAsk'))btn.onclick=async()=>{
+ const el=btn.previousElementSibling;
+ try{await navigator.clipboard.writeText(el.textContent);btn.textContent='已复制'}
+ catch{const range=document.createRange();range.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);btn.textContent='已选中，请手动复制'}
+ setTimeout(()=>btn.textContent='复制请求',2500)
+}
+</script>
+<h2>Skill 具备能力</h2>
+<section>
+<article><h3>品牌检查</h3><code>yeefung-ppt-brand</code><p>核对标志、品牌色与留白</p></article>
+<article><h3>版式匹配</h3><code>yeefung-ppt-layout</code><p>安排讲述顺序，选择版式并判断是否拆页</p></article>
+<article><h3>制作与审稿</h3><code>yeefung-ppt-kit</code><p>制作产品页，检查文字、图片与动效</p></article>
+</section>
+<aside class="limits" aria-labelledby="limits-title">
+<h3 id="limits-title">能力边界</h3>
+<p><strong>文件制作</strong><span>能否直接生成或修改 PPT、HTML 文件，取决于所用 AI 工具的文件处理能力</span></p>
+<p><strong>业务数据</strong><span>AI 可提示数字矛盾和缺失信息，产品参数、排名及案例数据仍需你对照原始资料核实</span></p>
+<p><strong>成品质量</strong><span>演示稿的最终质量取决于 AI 模型的能力和个人对内容的判断以及对视觉呈现的审美</span></p>
+</aside>
+<h2>首次安装</h2>
+<p>编辑或放映模板，无需安装 Skill<br>离线 HTML 不运行 AI，如需辅助创作，请在支持 Skill 的 AI 工具中安装</p>
+<ol><li>怡丰演示 Skill 安装包：详见市场部宣发</li>
+<li>在支持本地安装的工具中加载包含 SKILL.md 的仓库根目录，保留所有子目录</li>
+<li>新建对话，用下方示例验证品牌检查、版式匹配和制作与审稿</li>
+</ol>
+<h3>不确定怎么安装时，可以问 AI</h3>
+<blockquote>我有包含 SKILL.md 的 YeeFung PPT Skill 文件夹，请告诉我当前工具是否支持安装怡丰演示 Skill，并指导我操作。如果附件仅供本次对话读取，请说明限制。</blockquote>
+<p>如工具只接受 ZIP，可将 仓库根目录内的全部内容压缩为 YeeFungPPT-Skill.zip，确保 SKILL.md 位于压缩包根目录</p>
+<h3>安装后在新对话中验证</h3>
+<blockquote>请读取怡丰演示 Skill 根目录的 SKILL.md，按链接打开三个模块、颜色规范和文案与命名。列出模块用途、一个品牌色值和一条标点规则，标明来源。无法读取时，请指出缺失路径并指导我配置。</blockquote>
+<h2>先选页，再制作</h2>
+<blockquote>请根据附件，为项目业主安排一场 10 分钟的停车方案演示。先列讲述顺序，再推荐页面，标出缺少依据的内容。</blockquote>
+<h2>交付前检查</h2>
+<p>两个版本的修改不会自动同步，请分别检查交付文件</p>
+<ul>
+<li><strong>PowerPoint（PPT）</strong>　适合日常汇报与协作<br>重新打开文件，检查文字、图片与换行</li>
+<li><strong>HTML PPT</strong>　适合离线放映与品牌展示<br>先保存可编辑版，再导出放映版</li>
+</ul>
+<p>用实际交付文件逐页试播，核对业务数据、动效和链接</p>
+</main><footer><span>© 怡丰·市场</span><span>内部试用</span></footer></html>

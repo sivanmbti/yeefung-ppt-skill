@@ -1,0 +1,33 @@
+{
+  "base": {
+    "paper": "#FFFFFF",
+    "ink": "#1A1A1A",
+    "muted": "#666666",
+    "subtle": "#989898",
+    "rule": "#E6E6E6",
+    "surface": "#F2F2F2",
+    "accent": "#002FA7",
+    "green": "#44E064"
+  },
+  "chart": {
+    "barMuted": "muted"
+  },
+  "components": {
+    "titleEnd": "#5085F3",
+    "pillEnd": "#5284E1",
+    "card": "#F6F8FC",
+    "stripe": [
+      "#F5F9FA",
+      "#F7F8FC",
+      "#E5EFFD"
+    ],
+    "webWash": [
+      "#F1F5FF",
+      "#EAFAFA"
+    ],
+    "pptWash": [
+      "#ECFAFB",
+      "#F1F5FF"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "载重": {
+    "group": "性能",
+    "id": "weight"
+  },
+  "速度": {
+    "group": "性能",
+    "id": "gauge"
+  },
+  "精度": {
+    "group": "性能",
+    "id": "crosshair"
+  },
+  "电池": {
+    "group": "性能",
+    "id": "battery-charging"
+  },
+  "防撞": {
+    "group": "安全",
+    "id": "radar"
+  },
+  "急停": {
+    "group": "安全",
+    "id": "circle-stop"
+  },
+  "防护": {
+    "group": "安全",
+    "id": "shield"
+  },
+  "符合国家标准": {
+    "group": "安全",
+    "id": "shield-check"
+  },
+  "模块化设计": {
+    "group": "工程",
+    "id": "blocks"
+  },
+  "≤25天安装": {
+    "group": "工程",
+    "id": "calendar-clock"
+  },
+  "安装": {
+    "group": "工程",
+    "id": "hammer"
+  },
+  "结构": {
+    "group": "工程",
+    "id": "layers"
+  },
+  "导航": {
+    "group": "智能",
+    "id": "navigation"
+  },
+  "定位": {
+    "group": "智能",
+    "id": "map-pin"
+  },
+  "调度": {
+    "group": "智能",
+    "id": "workflow"
+  },
+  "控制": {
+    "group": "智能",
+    "id": "sliders-horizontal"
+  },
+  "免维护设计": {
+    "group": "运维",
+    "id": "wrench"
+  },
+  "维护": {
+    "group": "运维",
+    "id": "settings"
+  },
+  "能耗": {
+    "group": "运维",
+    "id": "zap"
+  },
+  "运行时间": {
+    "group": "运维",
+    "id": "clock"
+  },
+  "静音运行": {
+    "group": "体验",
+    "id": "volume-x"
+  },
+  "车载音响": {
+    "group": "体验",
+    "id": "volume-2"
+  },
+  "载客": {
+    "group": "体验",
+    "id": "users"
+  },
+  "路线设计": {
+    "group": "体验",
+    "id": "route"
+  }
+}
