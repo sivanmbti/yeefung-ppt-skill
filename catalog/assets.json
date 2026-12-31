@@ -1,0 +1,12 @@
+{
+  "logo": [
+    "assets/yeefung-logo-black.png",
+    "assets/yeefung-logo-black.svg",
+    "assets/yeefung-logo-blue.png",
+    "assets/yeefung-logo-blue.svg",
+    "assets/yeefung-logo-white.png",
+    "assets/yeefung-logo-white.svg"
+  ],
+  "use": "品牌演示沿用模板标志。照片与客户标识的外发权限须单独核对",
+  "policy": "references/knowledge/assets/README.md"
+}

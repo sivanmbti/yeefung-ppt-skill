@@ -1,0 +1,14 @@
+{
+  "name": "yeefung-skills",
+  "description": "怡丰品牌演示工具与使用指南",
+  "owner": {
+    "name": "YeeFung"
+  },
+  "plugins": [
+    {
+      "name": "yeefung-ppt",
+      "source": "./",
+      "description": "怡丰品牌演示策划、制作、旧稿重排与逐页审查"
+    }
+  ]
+}

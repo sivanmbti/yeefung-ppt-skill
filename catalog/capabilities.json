@@ -1,0 +1,24 @@
+{
+  "无命令环境生成短稿": "离线生成器.html",
+  "安装或不清楚需求": "references/onboarding.md",
+  "短讲试稿或追加公司简介": "workflows/quick.md",
+  "离线 HTML 演示": "workflows/html.md",
+  "纯文字操作流程正文": "references/arrange.md#短流程",
+  "新建整稿、指定版式": "workflows/create.md",
+  "Windows 短稿在案例前追加正文": "scripts/run.ps1",
+  "修改已有文件": "workflows/revise.md",
+  "已有稿追加解决方案或增删页面": "workflows/revise.md",
+  "Windows 检查章节和页码（先读母页索引）": "scripts/check-structure.ps1",
+  "附件合并与换版": "references/materials.md",
+  "审稿": "references/review.md",
+  "正式交付": "workflows/deliver.md",
+  "缺资料、失败或等待": "references/recovery.md",
+  "按业务查证": "catalog/scenarios.json",
+  "选图授权": "catalog/assets.json",
+  "运行条件": {
+    "Windows 自动选择 Node 18+ 或系统 PowerShell": "scripts/run.ps1",
+    "其他系统已有 Node 18+": "scripts/text5.cjs",
+    "缺少运行环境": "references/recovery.md"
+  },
+  "Windows 五六页试稿仅换序（先读修改流程）": "scripts/run.ps1"
+}
